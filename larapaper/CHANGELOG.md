@@ -1,3 +1,7 @@
+## 1.0.22
+
+- Update LaraPaper to 0.45.1 (https://github.com/usetrmnl/larapaper/releases/tag/0.45.1)
+
 ## 1.0.21
 
 - Update LaraPaper to 0.45.0 (https://github.com/usetrmnl/larapaper/releases/tag/0.45.0)
