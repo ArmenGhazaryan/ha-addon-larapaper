@@ -1,3 +1,7 @@
+## 1.0.29
+
+- Run the queue worker and scheduler as www-data instead of root. Fixes plugins failing to render with "touch(): Utime failed: Operation not permitted" after updates.
+
 ## 1.0.28
 
 - Update LaraPaper to 0.51.0 (https://github.com/usetrmnl/larapaper/releases/tag/0.51.0)
