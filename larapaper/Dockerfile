@@ -18,6 +18,9 @@ RUN for svc in laravel-queue laravel-scheduler; do \
       sed -i 's#^php /var/www/html/artisan#/command/s6-setuidgid www-data php /var/www/html/artisan#' "$f"; \
     done
 
+COPY 99-storage-owner.sh /etc/entrypoint.d/99-storage-owner.sh
+RUN sed -i 's/\r$//' /etc/entrypoint.d/99-storage-owner.sh && chmod +x /etc/entrypoint.d/99-storage-owner.sh
+
 COPY run.sh /ha-run.sh
 RUN sed -i 's/\r$//' /ha-run.sh && chmod +x /ha-run.sh
 

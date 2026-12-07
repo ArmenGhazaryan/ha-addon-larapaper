@@ -1,3 +1,7 @@
+## 1.0.30
+
+- Give compiled views and caches back to www-data after the startup "artisan optimize" step, which runs as root.
+
 ## 1.0.29
 
 - Run the queue worker and scheduler as www-data instead of root. Fixes plugins failing to render with "touch(): Utime failed: Operation not permitted" after updates.
