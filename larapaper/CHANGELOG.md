@@ -1,3 +1,7 @@
+## 1.0.31
+
+- Update LaraPaper to 0.51.1 (https://github.com/usetrmnl/larapaper/releases/tag/0.51.1)
+
 ## 1.0.30
 
 - Give compiled views and caches back to www-data after the startup "artisan optimize" step, which runs as root.
